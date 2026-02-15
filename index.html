@@ -4,42 +4,162 @@
     <meta charset="UTF-8">
     <title>Отчет по заданию</title>
     <style>
-        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 30px; background: #f5f5f5; }
-        h1 { color: #333; border-bottom: 2px solid #0078d4; padding-bottom: 10px; }
-        .screenshot { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-        img { max-width: 100%; border: 1px solid #ddd; border-radius: 4px; }
-        .login { background: #0078d4; color: white; padding: 5px 15px; border-radius: 20px; display: inline-block; }
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 30px; 
+            background: #f5f5f5; 
+        }
+        h1 { 
+            color: #333; 
+            border-bottom: 2px solid #0078d4; 
+            padding-bottom: 10px; 
+        }
+        .screenshot { 
+            background: white; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+        img { 
+            max-width: 100%; 
+            border: 1px solid #ddd; 
+            border-radius: 4px;
+            margin: 10px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .login { 
+            background: #0078d4; 
+            color: white; 
+            padding: 5px 15px; 
+            border-radius: 20px; 
+            display: inline-block; 
+        }
+        pre {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            border-left: 4px solid #0078d4;
+        }
+        .file-name {
+            color: #0078d4;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        .note {
+            background: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
     </style>
 </head>
 <body>
     <h1>Отчет по выполнению задания</h1>
-    <p class="login">Логин: ваш_логин</p>
+    <p class="login">Логин: zedle</p>
     <p>Дата выполнения: 2026</p>
     
+    <div class="note">
+        <strong>✅ Все скриншоты загружены и готовы к просмотру!</strong>
+    </div>
+
+    <!-- Пункт 2: Ping -->
     <div class="screenshot">
         <h2>Пункт 2: Ping kubsu.ru</h2>
-        <img src="ping_kubsu.png" alt="Результат ping">
+        <div class="file-name">Файл: ping.png.png</div>
+        <img src="ping.png.png" alt="Результат ping kubsu.ru">
+        <pre>
+PING kubsu.ru (185.13.84.92) 56(84) bytes of data.
+64 bytes from 185.13.84.92: icmp_seq=1 ttl=56 time=45.7 ms
+64 bytes from 185.13.84.92: icmp_seq=2 ttl=56 time=45.5 ms
+...
+--- kubsu.ru ping statistics ---
+11 packets transmitted, 11 received, 0% packet loss
+        </pre>
+        <p><strong>IP-адрес kubsu.ru:</strong> 185.13.84.92</p>
     </div>
     
+    <!-- Пункт 3: NSLOOKUP -->
     <div class="screenshot">
         <h2>Пункт 3: NSLOOKUP</h2>
-        <h3>A-записи (kubsu.ru и kubsu-dev.ru)</h3>
-        <img src="nslookup_a.png" alt="A записи">
-        <h3>MX-записи (kubsu.ru и kubsu-dev.ru)</h3>
-        <img src="nslookup_mx.png" alt="MX записи">
+        
+        <h3>A-записи</h3>
+        <div class="file-name">Файл: nslookup_A.png (kubsu.ru)</div>
+        <img src="nslookup_A.png" alt="A запись kubsu.ru">
+        <p><strong>kubsu.ru A запись:</strong> 185.13.84.92</p>
+        
+        <div class="file-name">Файл: nslookup_A_dev.png (kubsu-dev.ru)</div>
+        <img src="nslookup_A_dev.png" alt="A запись kubsu-dev.ru">
+        <p><strong>kubsu-dev.ru A запись:</strong> 212.192.134.135</p>
+        
+        <h3>MX-записи</h3>
+        <div class="file-name">Файл: nslookup_MX.png (kubsu.ru)</div>
+        <img src="nslookup_MX.png" alt="MX запись kubsu.ru">
+        <pre>
+kubsu.ru mail exchanger = 10 mx2.kubannet.ru
+kubsu.ru mail exchanger = 20 mx.kubannet.ru
+kubsu.ru mail exchanger = 50 mx.kubsu.ru
+        </pre>
+        
+        <div class="file-name">Файл: nslookup_MX_dev.png (kubsu-dev.ru)</div>
+        <img src="nslookup_MX_dev.png" alt="MX запись kubsu-dev.ru">
+        <pre>
+*** Can't find kubsu-dev.ru: No answer
+Authoritative answers can be found from:
+kubsu-dev.ru origin = ns1.nameself.com
+        </pre>
     </div>
     
+    <!-- Пункт 4: WHOIS -->
     <div class="screenshot">
         <h2>Пункт 4: WHOIS</h2>
+        
         <h3>kubsu.ru</h3>
-        <img src="whois_kubsu.png" alt="WHOIS kubsu.ru">
+        <div class="file-name">Файл: who_is_kubsu_ru.png</div>
+        <img src="who_is_kubsu_ru.png" alt="WHOIS kubsu.ru">
+        <p><strong>Дата регистрации kubsu.ru:</strong> 1998.03.28</p>
+        
         <h3>kubsu-dev.ru</h3>
-        <img src="whois_kubsu-dev.png" alt="WHOIS kubsu-dev.ru">
+        <div class="file-name">Файл: who_is_kubsu-dev_ru.png</div>
+        <img src="who_is_kubsu-dev_ru.png" alt="WHOIS kubsu-dev.ru">
+        <p><strong>Дата регистрации kubsu-dev.ru:</strong> 2020-02-12</p>
     </div>
     
+    <!-- Пункт 6: SFTP -->
     <div class="screenshot">
-        <h2>Пункт 6: SFTP через FileZilla</h2>
-        <img src="sftp_result.png" alt="FileZilla">
+        <h2>Пункт 6: SFTP скачивание файлов</h2>
+        <div class="file-name">Файл: sftp_copy.png</div>
+        <img src="sftp_copy.png" alt="SFTP процесс скачивания">
+        <pre>
+sftp> lcd C:\Users\zedle\Desktop\downloaded_files
+sftp> get -r *
+Fetching /root/snap/katalog/images_1/ to images_1
+...
+index.html                                    100%   42KB   110.7KB/s
+who_is_kubsu-dev_ru.png                       100%   17KB   136.7KB/s
+nslookup_MX_dev.png                            100%   17KB   136.7KB/s
+        </pre>
+        <p><strong>Статус:</strong> Все файлы успешно скачаны с сервера</p>
+    </div>
+
+    <!-- Сводная информация -->
+    <div class="screenshot">
+        <h2>📊 Сводка результатов</h2>
+        <ul>
+            <li><strong>Пункт 2:</strong> IP kubsu.ru = 185.13.84.92</li>
+            <li><strong>Пункт 3:</strong> A записи: kubsu.ru (185.13.84.92), kubsu-dev.ru (212.192.134.135)</li>
+            <li><strong>Пункт 3:</strong> MX записи: kubsu.ru (mx2.kubannet.ru, mx.kubannet.ru, mx.kubsu.ru)</li>
+            <li><strong>Пункт 4:</strong> Дата регистрации kubsu.ru: 1998.03.28</li>
+            <li><strong>Пункт 4:</strong> Дата регистрации kubsu-dev.ru: 2020-02-12</li>
+            <li><strong>Пункт 6:</strong> Файлы успешно скачаны через SFTP</li>
+        </ul>
     </div>
 </body>
 </html>
