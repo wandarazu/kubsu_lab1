@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Отчет по заданию</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 30px; background: #f5f5f5; }
+        h1 { color: #333; border-bottom: 2px solid #0078d4; padding-bottom: 10px; }
+        .screenshot { background: white; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        img { max-width: 100%; border: 1px solid #ddd; border-radius: 4px; }
+        .login { background: #0078d4; color: white; padding: 5px 15px; border-radius: 20px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <h1>Отчет по выполнению задания</h1>
+    <p class="login">Логин: ваш_логин</p>
+    <p>Дата выполнения: 2026</p>
+    
+    <div class="screenshot">
+        <h2>Пункт 2: Ping kubsu.ru</h2>
+        <img src="ping_kubsu.png" alt="Результат ping">
+    </div>
+    
+    <div class="screenshot">
+        <h2>Пункт 3: NSLOOKUP</h2>
+        <h3>A-записи (kubsu.ru и kubsu-dev.ru)</h3>
+        <img src="nslookup_a.png" alt="A записи">
+        <h3>MX-записи (kubsu.ru и kubsu-dev.ru)</h3>
+        <img src="nslookup_mx.png" alt="MX записи">
+    </div>
+    
+    <div class="screenshot">
+        <h2>Пункт 4: WHOIS</h2>
+        <h3>kubsu.ru</h3>
+        <img src="whois_kubsu.png" alt="WHOIS kubsu.ru">
+        <h3>kubsu-dev.ru</h3>
+        <img src="whois_kubsu-dev.png" alt="WHOIS kubsu-dev.ru">
+    </div>
+    
+    <div class="screenshot">
+        <h2>Пункт 6: SFTP через FileZilla</h2>
+        <img src="sftp_result.png" alt="FileZilla">
+    </div>
+</body>
+</html>
